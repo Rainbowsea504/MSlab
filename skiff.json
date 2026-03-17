@@ -1,0 +1,12 @@
+{
+    "appName": "MS-archive",
+    "contact": "YSY",
+    "team": "MS",
+    "replicas": { "prod": 1},
+    "customDomains": [
+      "openscholar.allen.ai",
+      "openscholar.apps.allenai.org",
+      "openscilm.allen.ai",
+      "openscilm.apps.allenai.org"
+    ]
+}
